@@ -1,0 +1,44 @@
+# 编译生成文件
+*.o
+*.elf
+*.bin
+*.lds
+*.map
+*.lst
+
+# 可执行文件
+vmMengOS
+
+# 目录
+build/
+output/
+
+# 编辑器文件
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 日志文件
+*.log
+qemu.log
+
+# 临时文件
+.tmp_*
+*.tmp
+
+# QEMU相关
+*.qcow2
+*.img
+
+# 测试文件
+test_*
+/tmp/
+
+# 预编译工具链
+/opt/riscv/
